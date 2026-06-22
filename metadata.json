@@ -1,0 +1,6 @@
+{
+  "name": "Woomy - AI Travel Planner",
+  "description": "Telegram bot that converts travel videos, links and screenshots into ready-to-use trip plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

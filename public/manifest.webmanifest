@@ -1,0 +1,16 @@
+{
+  "name": "Woomy",
+  "short_name": "Woomy",
+  "description": "AI-планировщик поездок в Telegram",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
